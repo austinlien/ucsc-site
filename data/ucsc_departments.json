@@ -1,0 +1,196 @@
+{
+  "departments": {
+    "engineering": {
+      "name": "Baskin School of Engineering",
+      "icon": "fas fa-cogs",
+      "color": "#0066cc",
+      "description": "Computer Science, Computer Engineering, and Technology",
+      "majors": {
+        "computer-science": {
+          "name": "Computer Science",
+          "icon": "fas fa-laptop-code",
+          "color": "#667eea",
+          "description": "Software development, algorithms, and systems"
+        },
+        "computer-engineering": {
+          "name": "Computer Engineering",
+          "icon": "fas fa-microchip",
+          "color": "#28a745",
+          "description": "Hardware and software integration"
+        },
+        "electrical-engineering": {
+          "name": "Electrical Engineering",
+          "icon": "fas fa-bolt",
+          "color": "#ffc107",
+          "description": "Electrical systems and power engineering"
+        },
+        "technology-information-management": {
+          "name": "Technology & Information Management",
+          "icon": "fas fa-database",
+          "color": "#17a2b8",
+          "description": "Information systems and technology management"
+        }
+      }
+    },
+    "physical-biological-sciences": {
+      "name": "Physical & Biological Sciences",
+      "icon": "fas fa-flask",
+      "color": "#28a745",
+      "description": "Biology, Chemistry, Physics, and Earth Sciences",
+      "majors": {
+        "biology": {
+          "name": "Biology",
+          "icon": "fas fa-dna",
+          "color": "#17a2b8",
+          "description": "Life sciences and natural processes"
+        },
+        "chemistry": {
+          "name": "Chemistry",
+          "icon": "fas fa-vial",
+          "color": "#9b59b6",
+          "description": "Chemical processes and molecular science"
+        },
+        "physics": {
+          "name": "Physics",
+          "icon": "fas fa-atom",
+          "color": "#3498db",
+          "description": "Physical laws and natural phenomena"
+        },
+        "earth-sciences": {
+          "name": "Earth Sciences",
+          "icon": "fas fa-mountain",
+          "color": "#8e44ad",
+          "description": "Geology, oceanography, and environmental science"
+        },
+        "mathematics": {
+          "name": "Mathematics",
+          "icon": "fas fa-calculator",
+          "color": "#e74c3c",
+          "description": "Advanced mathematical concepts and problem-solving"
+        }
+      }
+    },
+    "social-sciences": {
+      "name": "Social Sciences",
+      "icon": "fas fa-users",
+      "color": "#e67e22",
+      "description": "Psychology, Economics, Politics, and Sociology",
+      "majors": {
+        "psychology": {
+          "name": "Psychology",
+          "icon": "fas fa-brain",
+          "color": "#ffc107",
+          "description": "Human behavior and mental processes"
+        },
+        "economics": {
+          "name": "Economics",
+          "icon": "fas fa-chart-line",
+          "color": "#27ae60",
+          "description": "Economic theory and market analysis"
+        },
+        "politics": {
+          "name": "Politics",
+          "icon": "fas fa-landmark",
+          "color": "#34495e",
+          "description": "Political systems and governance"
+        },
+        "sociology": {
+          "name": "Sociology",
+          "icon": "fas fa-users-cog",
+          "color": "#8e44ad",
+          "description": "Social behavior and institutions"
+        },
+        "anthropology": {
+          "name": "Anthropology",
+          "icon": "fas fa-globe",
+          "color": "#f39c12",
+          "description": "Human culture and evolution"
+        }
+      }
+    },
+    "humanities": {
+      "name": "Humanities",
+      "icon": "fas fa-book",
+      "color": "#6f42c1",
+      "description": "Literature, History, Languages, and Philosophy",
+      "majors": {
+        "literature": {
+          "name": "Literature",
+          "icon": "fas fa-book-open",
+          "color": "#6f42c1",
+          "description": "Literary analysis and creative writing"
+        },
+        "history": {
+          "name": "History",
+          "icon": "fas fa-scroll",
+          "color": "#f39c12",
+          "description": "Historical analysis and research"
+        },
+        "philosophy": {
+          "name": "Philosophy",
+          "icon": "fas fa-lightbulb",
+          "color": "#e67e22",
+          "description": "Critical thinking and ethical reasoning"
+        },
+        "languages": {
+          "name": "Languages",
+          "icon": "fas fa-language",
+          "color": "#16a085",
+          "description": "Foreign language study and linguistics"
+        }
+      }
+    },
+    "arts": {
+      "name": "Arts",
+      "icon": "fas fa-palette",
+      "color": "#e91e63",
+      "description": "Visual Arts, Music, Theater, and Film",
+      "majors": {
+        "art": {
+          "name": "Art",
+          "icon": "fas fa-paint-brush",
+          "color": "#e67e22",
+          "description": "Visual arts and creative expression"
+        },
+        "music": {
+          "name": "Music",
+          "icon": "fas fa-music",
+          "color": "#8e44ad",
+          "description": "Musical performance and composition"
+        },
+        "theater": {
+          "name": "Theater Arts",
+          "icon": "fas fa-theater-masks",
+          "color": "#9b59b6",
+          "description": "Dramatic arts and performance"
+        },
+        "film": {
+          "name": "Film & Digital Media",
+          "icon": "fas fa-video",
+          "color": "#e74c3c",
+          "description": "Cinematic arts and digital production"
+        }
+      }
+    },
+    "business": {
+      "name": "Business & Economics",
+      "icon": "fas fa-briefcase",
+      "color": "#28a745",
+      "description": "Business Administration and Management",
+      "majors": {
+        "business-management": {
+          "name": "Business Management Economics",
+          "icon": "fas fa-briefcase",
+          "color": "#28a745",
+          "description": "Management, finance, and entrepreneurship"
+        },
+        "economics": {
+          "name": "Economics",
+          "icon": "fas fa-chart-line",
+          "color": "#27ae60",
+          "description": "Economic theory and market analysis"
+        }
+      }
+    }
+  }
+}

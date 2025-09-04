@@ -1,0 +1,33 @@
+{
+  "school_name": "Your University",
+  "base_url": "https://your-university.edu",
+  "majors_url": "https://your-university.edu/academics/majors",
+  "courses_url": "https://your-university.edu/academics/courses",
+  "selenium_timeout": 10,
+  "request_delay": 1,
+  "output_dir": "../data",
+  "majors": {
+    "computer-science": {
+      "url": "https://your-university.edu/cs-requirements",
+      "name": "Computer Science",
+      "icon": "fas fa-laptop-code",
+      "color": "#667eea"
+    },
+    "business": {
+      "url": "https://your-university.edu/business-requirements",
+      "name": "Business Administration",
+      "icon": "fas fa-briefcase",
+      "color": "#28a745"
+    }
+  },
+  "selectors": {
+    "major_card": "div.major-card, div.program-card, li.major-option",
+    "major_name": "h3, h4, .title, .name",
+    "major_description": "p, .description, .summary",
+    "course_item": "div.course-item, tr.course-row, li.course",
+    "course_code": ".code, .number, .id",
+    "course_title": ".title, .name, h3, h4",
+    "course_description": ".description, .summary, p",
+    "course_credits": ".credits, .units, .hours"
+  }
+}

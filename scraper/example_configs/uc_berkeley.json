@@ -1,0 +1,20 @@
+{
+  "school_name": "UC Berkeley",
+  "base_url": "https://www.berkeley.edu",
+  "majors_url": "https://admissions.berkeley.edu/majors",
+  "courses_url": "https://classes.berkeley.edu",
+  "selenium_timeout": 10,
+  "request_delay": 1,
+  "output_dir": "../data",
+  "majors": {},
+  "selectors": {
+    "major_card": "div.major-item, div.program-card",
+    "major_name": "h3.major-title, h4.program-name",
+    "major_description": "p.major-description, p.program-summary",
+    "course_item": "tr.course-row, div.course-listing",
+    "course_code": "td.course-code, span.course-number",
+    "course_title": "td.course-title, h5.course-title",
+    "course_description": "td.course-description, p.course-description",
+    "course_credits": "td.course-credits, span.credit-hours"
+  }
+}

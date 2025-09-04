@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Course Planner</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <div class="header-left">
+                    <h1><i class="fas fa-graduation-cap"></i> UCSC Course Planner</h1>
+                    <p>Plan your academic journey at UC Santa Cruz</p>
+                </div>
+                <div class="header-right">
+                    <div class="search-container">
+                        <input type="text" id="course-search" placeholder="Search courses (e.g., cse 101, math 19a, cs, calc)">
+                        <button id="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Department Selection Section -->
+            <section class="department-selection">
+                <h2>Select Your Department</h2>
+                <div class="department-grid">
+                    <!-- Department cards will be dynamically generated here -->
+                </div>
+            </section>
+
+            <!-- Major Selection Section -->
+            <section class="major-selection" id="major-selection" style="display: none;">
+                <h2>Select Your Major</h2>
+                <div class="major-grid">
+                    <!-- Major cards will be dynamically generated here -->
+                </div>
+                <button id="back-to-departments" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Departments
+                </button>
+            </section>
+
+            <!-- Course Requirements Section -->
+            <section class="course-requirements" id="course-requirements" style="display: none;">
+                <h2>Required Courses for <span id="selected-major"></span></h2>
+                <div class="filters">
+                    <select id="academic-year">
+                        <!-- Options will be populated dynamically -->
+                    </select>
+                    <select id="quarter">
+                        <!-- Options will be populated dynamically -->
+                    </select>
+                </div>
+                <div class="courses-grid" id="courses-grid">
+                    <!-- Course cards will be dynamically generated here -->
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Course Details Modal -->
+    <div class="modal" id="course-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-course-title"></h2>
+                <p id="modal-course-code"></p>
+            </div>
+            <div class="modal-body">
+                <div class="course-info">
+                    <h3>Course Information</h3>
+                    <p id="modal-course-description"></p>
+                    <p><strong>Credits:</strong> <span id="modal-course-credits"></span></p>
+                    <p><strong>Prerequisites:</strong> <span id="modal-course-prerequisites"></span></p>
+                </div>
+                
+                <div class="offerings-section">
+                    <h3>Current Offerings</h3>
+                    <div id="modal-offerings">
+                        <!-- Course offerings will be displayed here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Results Modal -->
+    <div class="modal" id="search-modal">
+        <div class="modal-content">
+            <span class="close" id="close-search">&times;</span>
+            <div class="modal-header">
+                <h2>Course Search Results</h2>
+                <p id="search-query"></p>
+            </div>
+            <div class="modal-body">
+                <div id="search-results">
+                    <!-- Search results will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script-ucsc.js"></script>
+</body>
+</html>

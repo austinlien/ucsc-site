@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Planner Admin</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .admin-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .admin-section {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e1e5e9;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        .form-group textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .btn-secondary {
+            background: #6c757d;
+        }
+        .course-item {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-left: 4px solid #667eea;
+        }
+        .course-item h4 {
+            margin: 0 0 10px 0;
+            color: #333;
+        }
+        .course-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .preview-section {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .preview-major-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 300px;
+            margin: 0 auto;
+        }
+        .preview-major-card i {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+        .preview-major-card h3 {
+            margin: 10px 0;
+            color: #333;
+        }
+        .preview-major-card p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="admin-container">
+        <header class="header">
+            <h1><i class="fas fa-cogs"></i> Course Planner Admin</h1>
+            <p>Manage majors and courses easily</p>
+        </header>
+
+        <div class="admin-section">
+            <h2><i class="fas fa-plus-circle"></i> Add New Major</h2>
+            <form id="major-form">
+                <div class="form-group">
+                    <label for="major-id">Major ID (URL-friendly):</label>
+                    <input type="text" id="major-id" placeholder="e.g., mathematics" required>
+                    <small>Use lowercase letters, numbers, and hyphens only</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="major-name">Major Name:</label>
+                    <input type="text" id="major-name" placeholder="e.g., Mathematics" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="major-icon">Icon Class (FontAwesome):</label>
+                    <input type="text" id="major-icon" placeholder="e.g., fas fa-calculator" required>
+                    <small>Use FontAwesome icon classes (e.g., fas fa-calculator)</small>
+                </div>
+                
+                <div class="form-group">
+                    <label for="major-description">Description:</label>
+                    <textarea id="major-description" placeholder="Brief description of the major" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="major-color">Color (Hex):</label>
+                    <input type="color" id="major-color" value="#667eea">
+                </div>
+                
+                <button type="submit" class="btn">
+                    <i class="fas fa-plus"></i> Add Major
+                </button>
+            </form>
+            
+            <div class="preview-section">
+                <h3>Preview:</h3>
+                <div id="major-preview" class="preview-major-card" style="display: none;">
+                    <i id="preview-icon"></i>
+                    <h3 id="preview-name"></h3>
+                    <p id="preview-description"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="admin-section">
+            <h2><i class="fas fa-list"></i> Current Majors</h2>
+            <div id="majors-list">
+                <!-- Majors will be loaded here -->
+            </div>
+        </div>
+
+        <div class="admin-section">
+            <h2><i class="fas fa-graduation-cap"></i> Add Course to Major</h2>
+            <form id="course-form">
+                <div class="form-group">
+                    <label for="course-major">Select Major:</label>
+                    <select id="course-major" required>
+                        <option value="">Choose a major...</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-code">Course Code:</label>
+                    <input type="text" id="course-code" placeholder="e.g., MATH101" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-title">Course Title:</label>
+                    <input type="text" id="course-title" placeholder="e.g., Calculus I" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-description">Description:</label>
+                    <textarea id="course-description" placeholder="Course description" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-credits">Credits:</label>
+                    <input type="number" id="course-credits" min="1" max="6" value="3" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course-prerequisites">Prerequisites:</label>
+                    <input type="text" id="course-prerequisites" placeholder="e.g., MATH100 or None">
+                </div>
+                
+                <button type="submit" class="btn">
+                    <i class="fas fa-plus"></i> Add Course
+                </button>
+            </form>
+        </div>
+
+        <div class="admin-section">
+            <h2><i class="fas fa-download"></i> Export/Import</h2>
+            <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                <button id="export-data" class="btn">
+                    <i class="fas fa-download"></i> Export All Data
+                </button>
+                <button id="import-data" class="btn btn-secondary">
+                    <i class="fas fa-upload"></i> Import Data
+                </button>
+                <input type="file" id="import-file" accept=".json" style="display: none;">
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

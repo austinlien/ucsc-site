@@ -1,0 +1,20 @@
+{
+  "academicYears": [
+    "2024-2025",
+    "2023-2024"
+  ],
+  "quarters": [
+    "fall",
+    "winter", 
+    "spring",
+    "summer"
+  ],
+  "defaultYear": "2024-2025",
+  "defaultQuarter": "fall",
+  "appSettings": {
+    "maxOfferingsPreview": 3,
+    "enableProfessorRatings": true,
+    "enableGPADisplay": true,
+    "enableReviewsCount": true
+  }
+}

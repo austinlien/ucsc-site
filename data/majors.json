@@ -1,0 +1,46 @@
+{
+  "majors": {
+    "computer-science": {
+      "name": "Computer Science",
+      "icon": "fas fa-laptop-code",
+      "description": "Software development, algorithms, and systems",
+      "color": "#667eea"
+    },
+    "business": {
+      "name": "Business Administration", 
+      "icon": "fas fa-briefcase",
+      "description": "Management, finance, and entrepreneurship",
+      "color": "#28a745"
+    },
+    "engineering": {
+      "name": "Engineering",
+      "icon": "fas fa-cogs", 
+      "description": "Problem-solving and technical innovation",
+      "color": "#dc3545"
+    },
+    "psychology": {
+      "name": "Psychology",
+      "icon": "fas fa-brain",
+      "description": "Human behavior and mental processes", 
+      "color": "#ffc107"
+    },
+    "biology": {
+      "name": "Biology",
+      "icon": "fas fa-dna",
+      "description": "Life sciences and natural processes",
+      "color": "#17a2b8"
+    },
+    "english": {
+      "name": "English Literature",
+      "icon": "fas fa-book",
+      "description": "Language, literature, and critical thinking",
+      "color": "#6f42c1"
+    },
+    "mathematics": {
+      "name": "Mathematics",
+      "icon": "fas fa-calculator",
+      "description": "Advanced mathematical concepts and problem-solving",
+      "color": "#e74c3c"
+    }
+  }
+}

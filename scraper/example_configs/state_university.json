@@ -1,0 +1,20 @@
+{
+  "school_name": "State University",
+  "base_url": "https://www.stateuniversity.edu",
+  "majors_url": "https://www.stateuniversity.edu/academics/programs",
+  "courses_url": "https://www.stateuniversity.edu/catalog/courses",
+  "selenium_timeout": 10,
+  "request_delay": 1,
+  "output_dir": "../data",
+  "majors": {},
+  "selectors": {
+    "major_card": "div.program-card, li.program-item",
+    "major_name": "h4.program-name, h3.program-title",
+    "major_description": "p.program-summary, p.program-description",
+    "course_item": "div.course-listing, tr.course-row",
+    "course_code": "span.course-number, td.course-code",
+    "course_title": "h5.course-title, td.course-title",
+    "course_description": "p.course-description, td.course-description",
+    "course_credits": "span.credit-hours, td.credits"
+  }
+}

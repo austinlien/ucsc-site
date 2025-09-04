@@ -1,0 +1,776 @@
+{
+  "computer-science": [
+    {
+      "code": "CS101",
+      "title": "Introduction to Programming",
+      "description": "Fundamental concepts of programming using Python. Covers variables, control structures, functions, and basic data structures.",
+      "credits": 4,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 9:00-9:50 AM",
+              "professor": {
+                "name": "Dr. Sarah Johnson",
+                "rating": 4.2,
+                "gpa": 3.4,
+                "reviews": 127
+              }
+            },
+            {
+              "section": "B", 
+              "time": "TTH 2:00-3:15 PM",
+              "professor": {
+                "name": "Prof. Michael Chen",
+                "rating": 4.5,
+                "gpa": 3.6,
+                "reviews": 89
+              }
+            }
+          ],
+          "winter": [
+            {
+              "section": "A",
+              "time": "MWF 10:00-10:50 AM",
+              "professor": {
+                "name": "Dr. Sarah Johnson",
+                "rating": 4.2,
+                "gpa": 3.4,
+                "reviews": 127
+              }
+            }
+          ],
+          "spring": [
+            {
+              "section": "A",
+              "time": "MWF 11:00-11:50 AM",
+              "professor": {
+                "name": "Prof. Michael Chen",
+                "rating": 4.5,
+                "gpa": 3.6,
+                "reviews": 89
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "CS201",
+      "title": "Data Structures and Algorithms",
+      "description": "Advanced programming concepts including arrays, linked lists, stacks, queues, trees, and sorting algorithms.",
+      "credits": 4,
+      "prerequisites": "CS101",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "TTH 9:30-10:45 AM",
+              "professor": {
+                "name": "Dr. Emily Rodriguez",
+                "rating": 4.7,
+                "gpa": 3.2,
+                "reviews": 156
+              }
+            }
+          ],
+          "winter": [
+            {
+              "section": "A",
+              "time": "MWF 1:00-1:50 PM",
+              "professor": {
+                "name": "Dr. Emily Rodriguez",
+                "rating": 4.7,
+                "gpa": 3.2,
+                "reviews": 156
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "CS301",
+      "title": "Database Systems",
+      "description": "Introduction to database design, SQL, normalization, and database management systems.",
+      "credits": 3,
+      "prerequisites": "CS201",
+      "offerings": {
+        "2024-2025": {
+          "spring": [
+            {
+              "section": "A",
+              "time": "TTH 2:00-3:15 PM",
+              "professor": {
+                "name": "Prof. David Kim",
+                "rating": 4.0,
+                "gpa": 3.5,
+                "reviews": 98
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "CS401",
+      "title": "Software Engineering",
+      "description": "Software development lifecycle, project management, testing, and team collaboration.",
+      "credits": 4,
+      "prerequisites": "CS301",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 2:00-2:50 PM",
+              "professor": {
+                "name": "Dr. Lisa Wang",
+                "rating": 4.3,
+                "gpa": 3.3,
+                "reviews": 112
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "business": [
+    {
+      "code": "BUS101",
+      "title": "Introduction to Business",
+      "description": "Overview of business concepts, organizational structures, and business environment.",
+      "credits": 3,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 10:00-10:50 AM",
+              "professor": {
+                "name": "Prof. Robert Smith",
+                "rating": 4.1,
+                "gpa": 3.7,
+                "reviews": 203
+              }
+            }
+          ],
+          "spring": [
+            {
+              "section": "A",
+              "time": "TTH 11:00-12:15 PM",
+              "professor": {
+                "name": "Prof. Robert Smith",
+                "rating": 4.1,
+                "gpa": 3.7,
+                "reviews": 203
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "BUS201",
+      "title": "Financial Accounting",
+      "description": "Principles of financial accounting, financial statements, and accounting cycles.",
+      "credits": 4,
+      "prerequisites": "BUS101",
+      "offerings": {
+        "2024-2025": {
+          "winter": [
+            {
+              "section": "A",
+              "time": "MWF 9:00-9:50 AM",
+              "professor": {
+                "name": "Dr. Jennifer Brown",
+                "rating": 4.4,
+                "gpa": 3.1,
+                "reviews": 145
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "BUS301",
+      "title": "Marketing Principles",
+      "description": "Marketing strategies, consumer behavior, and market research fundamentals.",
+      "credits": 3,
+      "prerequisites": "BUS101",
+      "offerings": {
+        "2024-2025": {
+          "spring": [
+            {
+              "section": "A",
+              "time": "TTH 1:00-2:15 PM",
+              "professor": {
+                "name": "Prof. Amanda Davis",
+                "rating": 4.6,
+                "gpa": 3.8,
+                "reviews": 167
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "engineering": [
+    {
+      "code": "ENG101",
+      "title": "Engineering Fundamentals",
+      "description": "Introduction to engineering principles, problem-solving, and design thinking.",
+      "credits": 4,
+      "prerequisites": "MATH101",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 8:00-8:50 AM",
+              "professor": {
+                "name": "Dr. James Wilson",
+                "rating": 4.0,
+                "gpa": 3.2,
+                "reviews": 134
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "ENG201",
+      "title": "Statics and Dynamics",
+      "description": "Mechanics of rigid bodies, force systems, and motion analysis.",
+      "credits": 4,
+      "prerequisites": "ENG101, MATH201",
+      "offerings": {
+        "2024-2025": {
+          "winter": [
+            {
+              "section": "A",
+              "time": "TTH 10:00-11:15 AM",
+              "professor": {
+                "name": "Prof. Maria Garcia",
+                "rating": 4.2,
+                "gpa": 3.0,
+                "reviews": 98
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "psychology": [
+    {
+      "code": "PSY101",
+      "title": "General Psychology",
+      "description": "Introduction to the scientific study of behavior and mental processes.",
+      "credits": 3,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 11:00-11:50 AM",
+              "professor": {
+                "name": "Dr. Patricia Lee",
+                "rating": 4.5,
+                "gpa": 3.6,
+                "reviews": 189
+              }
+            }
+          ],
+          "spring": [
+            {
+              "section": "A",
+              "time": "TTH 9:30-10:45 AM",
+              "professor": {
+                "name": "Dr. Patricia Lee",
+                "rating": 4.5,
+                "gpa": 3.6,
+                "reviews": 189
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "PSY201",
+      "title": "Research Methods in Psychology",
+      "description": "Experimental design, data analysis, and research methodology in psychology.",
+      "credits": 4,
+      "prerequisites": "PSY101, STAT101",
+      "offerings": {
+        "2024-2025": {
+          "winter": [
+            {
+              "section": "A",
+              "time": "MWF 1:00-1:50 PM",
+              "professor": {
+                "name": "Prof. Kevin Taylor",
+                "rating": 4.3,
+                "gpa": 3.4,
+                "reviews": 76
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "biology": [
+    {
+      "code": "BIO101",
+      "title": "General Biology I",
+      "description": "Introduction to biological principles, cell structure, and basic genetics.",
+      "credits": 4,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 9:00-9:50 AM",
+              "professor": {
+                "name": "Dr. Susan Martinez",
+                "rating": 4.1,
+                "gpa": 3.3,
+                "reviews": 156
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "BIO201",
+      "title": "General Biology II",
+      "description": "Continuation of biological principles, evolution, and ecology.",
+      "credits": 4,
+      "prerequisites": "BIO101",
+      "offerings": {
+        "2024-2025": {
+          "spring": [
+            {
+              "section": "A",
+              "time": "MWF 10:00-10:50 AM",
+              "professor": {
+                "name": "Dr. Susan Martinez",
+                "rating": 4.1,
+                "gpa": 3.3,
+                "reviews": 156
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "english": [
+    {
+      "code": "ENG101",
+      "title": "Composition and Rhetoric",
+      "description": "Development of writing skills, critical thinking, and argumentation.",
+      "credits": 3,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "TTH 9:30-10:45 AM",
+              "professor": {
+                "name": "Prof. Elizabeth White",
+                "rating": 4.4,
+                "gpa": 3.5,
+                "reviews": 178
+              }
+            }
+          ],
+          "spring": [
+            {
+              "section": "A",
+              "time": "MWF 1:00-1:50 PM",
+              "professor": {
+                "name": "Prof. Elizabeth White",
+                "rating": 4.4,
+                "gpa": 3.5,
+                "reviews": 178
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "ENG201",
+      "title": "British Literature Survey",
+      "description": "Survey of major British authors and literary movements from medieval to modern periods.",
+      "credits": 3,
+      "prerequisites": "ENG101",
+      "offerings": {
+        "2024-2025": {
+          "winter": [
+            {
+              "section": "A",
+              "time": "TTH 11:00-12:15 PM",
+              "professor": {
+                "name": "Dr. Thomas Anderson",
+                "rating": 4.2,
+                "gpa": 3.7,
+                "reviews": 92
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "mathematics": [
+    {
+      "code": "MATH 19A",
+      "title": "Calculus for Science, Engineering, and Mathematics",
+      "description": "Introduction to differential calculus, limits, and continuity. Designed for science and engineering majors.",
+      "credits": 5,
+      "prerequisites": "MATH 3 or placement test",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 9:00-9:50 AM",
+              "professor": {
+                "name": "Dr. John Smith",
+                "rating": 4.3,
+                "gpa": 3.2,
+                "reviews": 145
+              }
+            }
+          ],
+          "spring": [
+            {
+              "section": "A",
+              "time": "TTH 10:00-11:15 AM",
+              "professor": {
+                "name": "Prof. Jane Doe",
+                "rating": 4.1,
+                "gpa": 3.4,
+                "reviews": 98
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "MATH 19B",
+      "title": "Calculus for Science, Engineering, and Mathematics",
+      "description": "Integration techniques, applications of integration, and infinite series.",
+      "credits": 5,
+      "prerequisites": "MATH 19A",
+      "offerings": {
+        "2024-2025": {
+          "winter": [
+            {
+              "section": "A",
+              "time": "MWF 11:00-11:50 AM",
+              "professor": {
+                "name": "Dr. John Smith",
+                "rating": 4.3,
+                "gpa": 3.2,
+                "reviews": 145
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "computer-engineering": [
+    {
+      "code": "CSE 12",
+      "title": "Computer Systems and Assembly Language",
+      "description": "Introduction to computer organization, assembly language programming, and system-level programming.",
+      "credits": 5,
+      "prerequisites": "CSE 20 or equivalent",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 2:00-2:50 PM",
+              "professor": {
+                "name": "Dr. Sarah Chen",
+                "rating": 4.5,
+                "gpa": 3.1,
+                "reviews": 89
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "electrical-engineering": [
+    {
+      "code": "EE 101",
+      "title": "Introduction to Electrical Engineering",
+      "description": "Basic concepts of electrical engineering including circuit analysis and design.",
+      "credits": 4,
+      "prerequisites": "MATH 19A",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "TTH 1:00-2:15 PM",
+              "professor": {
+                "name": "Prof. Michael Rodriguez",
+                "rating": 4.2,
+                "gpa": 3.3,
+                "reviews": 67
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "technology-information-management": [
+    {
+      "code": "TIM 58",
+      "title": "Introduction to Information Systems",
+      "description": "Overview of information systems, databases, and technology management principles.",
+      "credits": 5,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 10:00-10:50 AM",
+              "professor": {
+                "name": "Dr. Lisa Wang",
+                "rating": 4.0,
+                "gpa": 3.5,
+                "reviews": 112
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "biology": [
+    {
+      "code": "BIOL 20A",
+      "title": "Cell and Molecular Biology",
+      "description": "Introduction to cell structure, molecular biology, and basic genetics.",
+      "credits": 5,
+      "prerequisites": "CHEM 1A or equivalent",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 9:00-9:50 AM",
+              "professor": {
+                "name": "Dr. Susan Martinez",
+                "rating": 4.1,
+                "gpa": 3.3,
+                "reviews": 156
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "chemistry": [
+    {
+      "code": "CHEM 1A",
+      "title": "General Chemistry",
+      "description": "Introduction to chemical principles, atomic structure, and bonding.",
+      "credits": 5,
+      "prerequisites": "MATH 3 or equivalent",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 11:00-11:50 AM",
+              "professor": {
+                "name": "Dr. Robert Kim",
+                "rating": 4.4,
+                "gpa": 3.0,
+                "reviews": 203
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "physics": [
+    {
+      "code": "PHYS 5A",
+      "title": "Introduction to Physics I",
+      "description": "Mechanics, waves, and thermodynamics for science and engineering majors.",
+      "credits": 5,
+      "prerequisites": "MATH 19A",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "TTH 2:00-3:15 PM",
+              "professor": {
+                "name": "Dr. James Wilson",
+                "rating": 4.0,
+                "gpa": 3.2,
+                "reviews": 134
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "psychology": [
+    {
+      "code": "PSYC 1",
+      "title": "Introduction to Psychology",
+      "description": "Survey of major areas of psychology including perception, learning, memory, and social behavior.",
+      "credits": 5,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 1:00-1:50 PM",
+              "professor": {
+                "name": "Dr. Patricia Lee",
+                "rating": 4.5,
+                "gpa": 3.6,
+                "reviews": 189
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "economics": [
+    {
+      "code": "ECON 1",
+      "title": "Introduction to Economics",
+      "description": "Introduction to microeconomics and macroeconomics principles.",
+      "credits": 5,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "TTH 9:30-10:45 AM",
+              "professor": {
+                "name": "Prof. David Brown",
+                "rating": 4.2,
+                "gpa": 3.4,
+                "reviews": 167
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "literature": [
+    {
+      "code": "LIT 1",
+      "title": "Introduction to Literature",
+      "description": "Introduction to literary analysis and critical thinking through various genres.",
+      "credits": 5,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 2:00-2:50 PM",
+              "professor": {
+                "name": "Prof. Elizabeth White",
+                "rating": 4.4,
+                "gpa": 3.5,
+                "reviews": 178
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "art": [
+    {
+      "code": "ART 1",
+      "title": "Introduction to Art",
+      "description": "Introduction to visual arts, art history, and creative expression.",
+      "credits": 5,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "TTH 1:00-2:15 PM",
+              "professor": {
+                "name": "Prof. Maria Garcia",
+                "rating": 4.6,
+                "gpa": 3.7,
+                "reviews": 95
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "business-management": [
+    {
+      "code": "BUS 80A",
+      "title": "Introduction to Business",
+      "description": "Overview of business concepts, organizational structures, and business environment.",
+      "credits": 5,
+      "prerequisites": "None",
+      "offerings": {
+        "2024-2025": {
+          "fall": [
+            {
+              "section": "A",
+              "time": "MWF 10:00-10:50 AM",
+              "professor": {
+                "name": "Prof. Robert Smith",
+                "rating": 4.1,
+                "gpa": 3.7,
+                "reviews": 203
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
